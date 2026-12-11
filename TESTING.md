@@ -35,4 +35,4 @@ chunk round trip; 3000 screen-side sets while rendering), DSP test 5/5.
 | 7 | Q-Links | Rate, Intensity, Channel Delay, Mix and Bypass on the first knobs |
 | 8 | Save the project, reload it | Settings come back |
 
-Tested 2026-12-11 on an MPC Live II, MPC OS 3.10.1: steps 1 and 6 (listed, presets work).
+Tested 2026-12-11 on an MPC Live II, MPC OS 3.10.1, with the 1.0.0 release zip: steps 1 and 6 (listed, loads, presets work).
