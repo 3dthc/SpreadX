@@ -1,0 +1,9 @@
+{
+  "params": [
+    {"key": "rate", "name": "Rate", "min": 0, "max": 1000, "default": 151, "dynamic_display": true},
+    {"key": "intensity", "name": "Intensity", "min": 0, "max": 100, "default": 50, "dynamic_display": true},
+    {"key": "ch_delay", "name": "Channel Delay", "min": 0, "max": 250, "default": 80, "dynamic_display": true},
+    {"key": "mix", "name": "Mix", "min": 0, "max": 100, "default": 50, "dynamic_display": true},
+    {"key": "bypass", "name": "Bypass", "min": 0, "max": 1, "default": 0, "display": "int"}
+  ]
+}

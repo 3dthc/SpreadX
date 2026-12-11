@@ -1,0 +1,27 @@
+{
+  "name": "SpreadX",
+  "vendor": "3DTHC",
+  "uid": "VSpr",
+  "version": 1000,
+  "so": "spreadx.so",
+  "params": "params.json",
+  "effect": true,
+  "layout": "layout.conf",
+  "art": "html",
+  "presets": "presets.json",
+  "targets": ["armv7", "aarch64"],
+  "build": {
+    "root": "..",
+    "sources": [
+      "src/engine.cpp"
+    ],
+    "cflags": [
+      "-O2",
+      "-std=c++17",
+      "-Isrc"
+    ],
+    "libs": [
+      "-lm"
+    ]
+  }
+}

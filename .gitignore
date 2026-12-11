@@ -1,0 +1,6 @@
+vst/build/
+dist/
+__pycache__/
+vst/art/mockup.png
+vst/art/knob_check.png
+.shots/

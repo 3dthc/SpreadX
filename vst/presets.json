@@ -1,0 +1,20 @@
+{
+  "presets": [
+    {"name": "Default", "values": {"rate": 151, "intensity": 50, "ch_delay": 80, "mix": 50, "bypass": 0}},
+    {"name": "Lead Vocal - Subtle", "values": {"rate": 40, "intensity": 25, "ch_delay": 40, "mix": 30, "bypass": 0}},
+    {"name": "Lead Vocal - Air", "values": {"rate": 151, "intensity": 35, "ch_delay": 60, "mix": 35, "bypass": 0}},
+    {"name": "Lead Vocal - Wide", "values": {"rate": 190, "intensity": 55, "ch_delay": 110, "mix": 45, "bypass": 0}},
+    {"name": "Double Tracker", "values": {"rate": 253, "intensity": 60, "ch_delay": 220, "mix": 50, "bypass": 0}},
+    {"name": "Backing Stack Wide", "values": {"rate": 190, "intensity": 70, "ch_delay": 160, "mix": 60, "bypass": 0}},
+    {"name": "Harmony Spread", "values": {"rate": 128, "intensity": 65, "ch_delay": 140, "mix": 55, "bypass": 0}},
+    {"name": "Ad-lib Spread", "values": {"rate": 389, "intensity": 75, "ch_delay": 180, "mix": 65, "bypass": 0}},
+    {"name": "Haas Widener", "values": {"rate": 0, "intensity": 5, "ch_delay": 250, "mix": 45, "bypass": 0}},
+    {"name": "Chorus Vox", "values": {"rate": 341, "intensity": 90, "ch_delay": 30, "mix": 50, "bypass": 0}},
+    {"name": "Slow Stereo Phase", "values": {"rate": 0, "intensity": 80, "ch_delay": 120, "mix": 50, "bypass": 0}},
+    {"name": "Phasing Wide", "values": {"rate": 452, "intensity": 80, "ch_delay": 200, "mix": 50, "bypass": 0}},
+    {"name": "Fast Shimmer", "values": {"rate": 690, "intensity": 40, "ch_delay": 90, "mix": 40, "bypass": 0}},
+    {"name": "Vibrato Wobble", "values": {"rate": 841, "intensity": 100, "ch_delay": 20, "mix": 60, "bypass": 0}},
+    {"name": "Mono-Safe Light", "values": {"rate": 102, "intensity": 30, "ch_delay": 20, "mix": 25, "bypass": 0}},
+    {"name": "Wet Only Spread", "values": {"rate": 224, "intensity": 60, "ch_delay": 150, "mix": 100, "bypass": 0}}
+  ]
+}

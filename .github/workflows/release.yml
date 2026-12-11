@@ -1,0 +1,34 @@
+# Builds SpreadX in GitHub Actions and attaches its zips to a DRAFT release (tools pinned to one mpc-vst-plugins commit,
+# in both places). Install the zip on an MPC, test it, then publish the draft.
+#   Actions -> Release -> Run workflow: version
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, e.g. 1.0.0
+        type: string
+        required: true
+      dry_run:
+        description: Build and package only (zip and previews as run artifacts), no draft release
+        type: boolean
+        default: false
+
+jobs:
+  vst:
+    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@860807012d78a1b997863fae618f72d0da5945d1
+    permissions: { contents: write }
+    secrets: inherit   # optional Apple signing/notarization (mpc-vst-plugins docs/DESKTOP_VST3.md)
+    with:
+      tag: spreadx-vst-v${{ inputs.version }}
+      version: ${{ inputs.version }}
+      tools_ref: 860807012d78a1b997863fae618f72d0da5945d1
+      vst_dir: vst
+      build: '"$MPC_VST/tools/build_port.sh" vst/vst.json'
+      host_test: '"$MPC_VST/tools/test_port.sh" vst/vst.json'
+      about: A simple stereo spreader for layering vocals - Rate, Intensity, Channel Delay and Mix, with 16 presets.
+      plugin_id: spreadx
+      license: MIT
+      dry_run: ${{ inputs.dry_run }}
+      desktop: true
