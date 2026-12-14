@@ -13,7 +13,7 @@ plugin_json() {   # $1 = file32 | file64
 {
   "name": "SpreadX",
   "manufacturer": "3DTHC",
-  "version": "1.0",
+  "version": "1.0.1",
   "format": "vst2",
   "kind": "effect",
   "uid": "0x56537072",

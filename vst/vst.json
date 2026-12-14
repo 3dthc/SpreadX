@@ -2,7 +2,7 @@
   "name": "SpreadX",
   "vendor": "3DTHC",
   "uid": "VSpr",
-  "version": 1000,
+  "version": 1010,
   "so": "spreadx.so",
   "params": "params.json",
   "effect": true,
