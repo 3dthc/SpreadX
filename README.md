@@ -31,7 +31,7 @@ Install it from the [Open MPC catalog](https://open-mpc.github.io/) with the Plu
 download `SpreadX-<version>-mpc-armv7.zip` (Gen1: MPC Live/Live II/One/X/Key 61/Force) or `SpreadX-<version>-mpc-aarch64.zip`
 (Gen2: Live III, One G2, Key G2) from [Releases](../../releases). The zip's `INSTALL.md` has the steps. On MPC OS 3.10.1 and
 later, the plugin folder goes in `VST2 Plugins` at the root of a drive (turn on Preferences > Enhancements > External
-Plugin Support). Tested on an MPC Live II.
+Plugin Support). SpreadX needs MPC OS 3.x. Tested on an MPC Live II.
 
 ## On a computer (MPC Desktop, Logic Pro, DAWs)
 Each release also has SpreadX for a computer, with the same sound and skin: `SpreadX-<version>-macos-au.zip` (Logic Pro,
