@@ -37,4 +37,6 @@ chunk round trip; 3000 screen-side sets while rendering), DSP test 5/5.
 
 Tested 2026-12-11 on an MPC Live II, MPC OS 3.10.1, with the 1.0.0 release zip: steps 1 and 6 (listed, loads, presets work).
 
-Tested 2026-12-14 on an MPC Live II, MPC OS 3.10.1, with the 1.0.1 release zip: loads, presets change the knobs, and settings come back after a project save and reload. The plugin folder was copied into `VST2 Plugins` by hand; `install.sh` has not been run on a device. The final 1.0.1 zip was repackaged afterwards with the same `spreadx.so` (byte for byte).
+Tested 2026-12-14 on an MPC Live II, MPC OS 3.10.1, with the 1.0.1 release zip: loads, presets change the knobs, and settings come back after a project save and reload. The plugin folder was copied into `VST2 Plugins` by hand. The final 1.0.1 zip was repackaged afterwards with the same `spreadx.so` (byte for byte).
+
+`install.sh` from the published 1.0.1 zip, same device and day, as a fresh install without options: it chose `/sdcard/VST2 Plugins`, all 13 files match the zip, and SpreadX opens on a track. An earlier run chose `/media/az01-internal/VST2 Plugins`, because an empty folder with that name was on the settings drive; SpreadX could not be added to a track from there. If that happens, remove that folder if it is empty, or run `install.sh -t "/sdcard/VST2 Plugins"`.
