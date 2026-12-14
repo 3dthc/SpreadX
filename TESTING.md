@@ -36,3 +36,5 @@ chunk round trip; 3000 screen-side sets while rendering), DSP test 5/5.
 | 8 | Save the project, reload it | Settings come back |
 
 Tested 2026-12-11 on an MPC Live II, MPC OS 3.10.1, with the 1.0.0 release zip: steps 1 and 6 (listed, loads, presets work).
+
+Tested 2026-12-14 on an MPC Live II, MPC OS 3.10.1, with the 1.0.1 release zip: loads, presets change the knobs, and settings come back after a project save and reload.

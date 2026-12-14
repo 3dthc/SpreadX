@@ -1,3 +1,4 @@
 [
+  { "version": "1.0.1", "device": "MPC Live II", "firmware": "3.10.1", "date": "2026-12-14" },
   { "version": "1.0.0", "device": "MPC Live II", "firmware": "3.10.1", "date": "2026-12-11" }
 ]
