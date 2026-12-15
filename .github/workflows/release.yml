@@ -17,13 +17,13 @@ on:
 
 jobs:
   vst:
-    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@dddb1bba396fe4226ec0347762fd3c866163290d
+    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@0d75ca7c7b839bace3eaa5645bc37646894d49fe
     permissions: { contents: write }
     secrets: inherit   # optional Apple signing/notarization (mpc-vst-plugins docs/DESKTOP_VST3.md)
     with:
       tag: spreadx-vst-v${{ inputs.version }}
       version: ${{ inputs.version }}
-      tools_ref: dddb1bba396fe4226ec0347762fd3c866163290d
+      tools_ref: 0d75ca7c7b839bace3eaa5645bc37646894d49fe
       vst_dir: vst
       build: '"$MPC_VST/tools/build_port.sh" vst/vst.json'
       host_test: '"$MPC_VST/tools/test_port.sh" vst/vst.json'
